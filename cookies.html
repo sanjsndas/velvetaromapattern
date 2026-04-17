@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Cookies & Crimson Consent | Velvet Aroma Pattern</title>
+    <meta name="description" content="Learn how Velvet Aroma Pattern uses cookies, tracking technologies, and your choices regarding data flavor. Our Cookies Policy details essential, functional, and analytical cookies in the red-black kitchen.">
+    <meta name="keywords" content="cookies policy, velvet aroma pattern, cookie consent, tracking, GDPR, kitchen analytics, red black cookies">
+    <meta name="author" content="Velvet Aroma Pattern">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0505;
+            background-image: radial-gradient(circle at 70% 20%, rgba(60, 0, 0, 0.55) 0%, #020000 98%);
+            font-family: 'Segoe UI', 'Roboto', 'Merriweather', Georgia, serif;
+            color: #f0e2e2;
+            line-height: 1.55;
+        }
+
+        :root {
+            --velvet-red: #b91c1c;
+            --deep-crimson: #8b0000;
+            --smoke-black: #111111;
+            --charcoal: #1a1a1a;
+            --ruby-glow: #e63946;
+            --text-light: #f9e0e0;
+            --border-gold: #b85c1a;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            background: #1e0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b22222;
+            border-radius: 10px;
+        }
+
+        a {
+            color: #ffa0a0;
+            text-decoration: none;
+            transition: 0.2s;
+            border-bottom: 1px dotted transparent;
+        }
+        a:hover {
+            color: #ffd0d0;
+            border-bottom: 1px solid var(--velvet-red);
+        }
+
+        /* header identical to terms page */
+        .velvet-header {
+            background: #0c0000cc;
+            backdrop-filter: blur(12px);
+            border-bottom: 3px solid var(--velvet-red);
+            padding: 1.2rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.7);
+        }
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+        }
+        .logo h1 {
+            font-size: 1.9rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #f03e3e, #9a1f1f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 4px #2f0000;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #cfa5a5;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            font-weight: 500;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #f0cfcf;
+        }
+        .nav-links a:hover { color: #ff6b6b; }
+
+        .container {
+            max-width: 1300px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Cookies hero */
+        .cookies-hero {
+            background: linear-gradient(125deg, #1d0909 0%, #080101 100%);
+            border-radius: 48px;
+            padding: 2rem 2.5rem;
+            margin-bottom: 2.5rem;
+            border: 1px solid #9a3a3a;
+            box-shadow: 0 20px 28px -10px black;
+            text-align: center;
+        }
+        .cookies-hero h2 {
+            font-size: 2.6rem;
+            color: #ff8a8a;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 6px #3f0000;
+        }
+        .cookies-hero p {
+            max-width: 760px;
+            margin: 1rem auto 0;
+            font-size: 1.1rem;
+            color: #e0bcbc;
+        }
+
+        /* policy card */
+        .policy-card {
+            background: #120606e5;
+            backdrop-filter: blur(5px);
+            border-radius: 48px;
+            border: 1px solid #b34b4b;
+            padding: 2rem 2.2rem;
+            margin-bottom: 2.5rem;
+        }
+        .policy-card h3 {
+            font-size: 1.9rem;
+            color: #ffb3b3;
+            border-left: 7px solid var(--velvet-red);
+            padding-left: 1.2rem;
+            margin: 1.8rem 0 1rem 0;
+        }
+        .policy-card h3:first-of-type {
+            margin-top: 0;
+        }
+        .policy-card h4 {
+            font-size: 1.3rem;
+            color: #f2b0b0;
+            margin: 1.2rem 0 0.5rem 0;
+            font-weight: 600;
+        }
+        .policy-card p, .policy-card li {
+            margin-bottom: 0.85rem;
+            color: #f2dede;
+        }
+        .policy-card ul, .policy-card ol {
+            margin: 0.8rem 0 1rem 1.8rem;
+        }
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #1d0b0b;
+            border-radius: 24px;
+            overflow: hidden;
+            margin: 1.2rem 0;
+        }
+        .cookie-table th, .cookie-table td {
+            border: 1px solid #933333;
+            padding: 0.8rem 1rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .cookie-table th {
+            background-color: #2a0f0f;
+            color: #ffcfcf;
+            font-weight: 700;
+        }
+        .consent-badge {
+            background: #2a1212;
+            border-left: 4px solid #e05a5a;
+            padding: 1.2rem;
+            border-radius: 32px;
+            margin: 1.2rem 0;
+        }
+        .btn-cookie-pref {
+            display: inline-block;
+            background: #2d0e0e;
+            border: 1px solid #bc4e4e;
+            padding: 0.5rem 1.4rem;
+            border-radius: 40px;
+            color: #ffc2c2;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+            margin-right: 1rem;
+            margin-top: 0.5rem;
+        }
+        .btn-cookie-pref:hover {
+            background: #621c1c;
+            border-color: #f07171;
+            color: white;
+        }
+        .update-stamp {
+            font-size: 0.85rem;
+            text-align: right;
+            border-top: 1px solid #883333;
+            padding-top: 1.2rem;
+            margin-top: 2rem;
+            color: #c18f8f;
+        }
+        .policy-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0 1rem;
+        }
+        .policy-links a {
+            background: #1d0a0a;
+            padding: 0.5rem 1.4rem;
+            border-radius: 60px;
+            font-size: 0.9rem;
+            border: 1px solid #ac4c4c;
+            transition: 0.2s;
+        }
+        .policy-links a:hover {
+            background: #4a1717;
+            border-color: #e06e6e;
+        }
+        footer {
+            background: #050000;
+            border-top: 3px solid var(--velvet-red);
+            padding: 2rem 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.95rem;
+        }
+        .footer-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .footer-contact {
+            background: #1e0808;
+            padding: 0.8rem 1.5rem;
+            border-radius: 38px;
+            font-weight: 500;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 1.8rem;
+            color: #ab7b7b;
+        }
+        @media (max-width: 680px) {
+            .container {
+                padding: 0 1.2rem;
+            }
+            .policy-card {
+                padding: 1.5rem;
+            }
+            .cookies-hero h2 {
+                font-size: 1.8rem;
+            }
+            .cookie-table th, .cookie-table td {
+                padding: 0.5rem;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="velvet-header">
+    <div class="header-container">
+        <div class="logo">
+            <h1>✦ VELVET AROMA PATTERN ✦</h1>
+            <p>where crimson spice meets obsidian flavour</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html" style="color:#ff7b7b; border-bottom:2px solid #b91c1c;">🍪 Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<main class="container">
+    <div class="cookies-hero">
+        <h2>🍪 CRIMSON CONSENT & CRUMBLE</h2>
+        <p>Our use of cookies and similar tracking technologies — transparency is the finest spice. Read how we season your browsing experience with essential, functional, and analytical cookies, and learn how to manage your flavour preferences.</p>
+    </div>
+
+    <div class="policy-card">
+        <h3>1. WHAT ARE COOKIES?</h3>
+        <p>Cookies are small text files stored on your device (computer, tablet, or mobile) when you visit websites. They help us remember your actions and preferences (such as login, language, font size, and other display preferences) over a period of time, so you don’t have to keep re-entering them whenever you come back to the Velvet Aroma Pattern kitchen or browse from one page to another.</p>
+        <p>We also use similar technologies like local storage, pixel tags, and web beacons. Throughout this policy, “cookies” refer to all these technologies that collect information automatically.</p>
+
+        <h3>2. WHY WE USE COOKIES (THE AROMA BLEND)</h3>
+        <p>Within the crimson & black ecosystem, we deploy cookies for the following core purposes:</p>
+        <ul>
+            <li>✨ <strong>Strictly Necessary:</strong> To enable core functionality such as page navigation, secure areas, and cookie consent remembrance. The site cannot function properly without these.</li>
+            <li>📊 <strong>Performance & Analytics:</strong> To count visits and traffic sources, measure and improve site performance, understand which recipes are most popular, and detect browsing issues.</li>
+            <li>🎨 <strong>Functional Preferences:</strong> To remember your interface choices (like dark mode, saved recipe bookmarks, or preferred measurement units) to enhance your experience.</li>
+            <li>🎯 <strong>Targeting / Advertising (limited):</strong> In the future, we may work with partners to display relevant culinary content. However, we never sell personal data and any marketing cookies will require explicit opt-in.</li>
+        </ul>
+
+        <h3>3. SPECIFIC COOKIES WE USE</h3>
+        <p>The table below describes the individual cookies served through the Velvet Aroma Pattern domain and selected third-party analytics tools.</p>
+        <table class="cookie-table">
+            <thead>
+                <tr><th>Cookie Name</th><th>Type / Duration</th><th>Purpose</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>velvet_session</td><td>Essential / Session</td><td>Stores temporary session identifier to enable secure browsing and navigation. Expires when you close the browser.</td></tr>
+                <tr><td>cookie_consent_prefs</td><td>Essential / 12 months</td><td>Remembers your cookie preferences (accept/reject non-essential cookies). Set when you interact with our cookie banner.</td></tr>
+                <tr><td>user_recipe_bookmark</td><td>Functional / 90 days</td><td>Allows you to save favorite recipes in your personal 'Spice Locker' (if you use the bookmark feature).</td></tr>
+                <tr><td>_ga, _ga_* (Google Analytics)</td><td>Analytics / 2 years</td><td>Distinguishes unique users and throttles request rate. Helps us understand how visitors interact with recipes and pages. Anonymized IP addresses.</td></tr>
+                <tr><td>_gid</td><td>Analytics / 24 hours</td><td>Used to distinguish users for analytics reporting.</td></tr>
+                <tr><td>pattern_pref_theme</td><td>Functional / Persistent (1 year)</td><td>Stores your preferred visual theme (crimson deep or smokey contrast) across visits.</td></tr>
+            </tbody>
+        </table>
+        <p>Please note: third-party services (e.g., YouTube for embedded cooking tutorials, Vimeo, or recipe printing plugins) may place additional cookies. We do not control those cookies; please refer to respective third-party privacy policies.</p>
+
+        <h3>4. YOUR CONSENT AND CONTROL (THE COVENANT OF CHOICE)</h3>
+        <p>When you first visit Velvet Aroma Pattern, a cookie banner will appear asking for your consent to set non-essential cookies (analytics and functional preferences except strictly necessary ones). You can change your mind at any time by adjusting your preferences via the “Cookie Settings” link in the footer or by clicking the button below.</p>
+        <div class="consent-badge">
+            <p><strong>⚙️ Manage your cookie consent preferences:</strong> You may accept or reject different categories of cookies. Essential cookies cannot be disabled as they ensure basic functions. Withdrawing consent does not affect the lawfulness of processing based on consent before its withdrawal.</p>
+            <div>
+                <button id="acceptAllCookiesBtn" class="btn-cookie-pref">✅ Accept All Cookies</button>
+                <button id="rejectNonEssentialBtn" class="btn-cookie-pref">❌ Reject Non-Essential</button>
+                <button id="openPreferencesBtn" class="btn-cookie-pref">⚙️ Advanced Preferences</button>
+            </div>
+            <p style="font-size: 0.85rem; margin-top: 0.8rem;">* Preferences are stored using a persistent cookie. You may also configure your browser to block or delete cookies entirely, though that might affect site experience.</p>
+        </div>
+        <p>Most web browsers allow control of cookies through their settings. To learn more about managing cookies via your browser, visit aboutcookies.org or your browser’s help section. Please note that disabling certain cookies may impact the functionality of the Atelier, such as remembering your recipe bookmarks.</p>
+
+        <h3>5. DURATION & STORAGE OF COOKIES</h3>
+        <p>We use both “session cookies” (which expire once you close your web browser) and “persistent cookies” (which remain on your device until they expire or you delete them). Persistent cookies help us recognize you as a returning visitor and tailor content accordingly. Their retention periods are stated in the table above — typically between 24 hours and 2 years. We do not retain cookie data longer than necessary for the relevant purpose.</p>
+
+        <h3>6. THIRD-PARTY COOKIES AND ANALYTICS</h3>
+        <p>We use Google Analytics to gather anonymous statistics about usage, such as which recipes are most popular and how users navigate our site. Google Analytics sets first-party cookies (_ga, _gid) to generate reports. Google may also transfer this information to third parties where required by law. We have enabled IP anonymization to protect your identity. To opt out of Google Analytics entirely, you can install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.</p>
+        <p>Any embedded content from platforms like Instagram or Pinterest may set their own tracking cookies; we recommend reviewing their policies if you interact with those features. The Velvet Aroma Pattern does not share your personal data with advertisers for cross-site tracking unless you explicitly consent (and we currently run no behavioral ads).</p>
+
+        <h3>7. UPDATES TO THIS COOKIE POLICY</h3>
+        <p>We may revise this Cookies Policy from time to time to reflect changes in technology, regulation, or our operations. Any material changes will be communicated via a notice on the website or by email (if you are a registered user). The “Last updated” date at the bottom of this page indicates when the policy was last revised. Your continued use of the site following the posting of changes constitutes acceptance of those changes.</p>
+
+        <h3>8. CONTACT & COMPLAINTS</h3>
+        <p>If you have any questions about our use of cookies or wish to exercise your rights regarding your personal data, please contact our Data Protection Steward at <a href="mailto:dpo@velvetaromapattern.com">dpo@velvetaromapattern.com</a> or write to the postal address provided in the footer. You also have the right to lodge a complaint with the UK Information Commissioner’s Office (ICO) if you believe your data protection rights have been infringed.</p>
+
+        <div class="signature-block" style="margin-top: 2rem; background: #1f0808; border-radius: 32px; padding: 1.2rem; text-align: center; border: 1px dashed #bd5a5a;">
+            <p>🍪 “A well-baked cookie holds the memory of warmth — just as our digital cookies preserve your experience without compromising trust.” — Crimson Codex, 2026</p>
+        </div>
+
+        <div class="update-stamp">
+            📅 Cookies Policy last updated: 14th April 2026 — Version 1.2 (Compliance with PECR & GDPR)
+        </div>
+    </div>
+
+    <div class="policy-links">
+        <a href="privacy.html">🔒 Privacy Policy</a>
+        <a href="terms.html">📜 Terms of Service</a>
+        <a href="contact.html">✉️ Contact Data Officer</a>
+        <a href="index.html">🏠 Back to Kitchen</a>
+    </div>
+
+    <div style="background: #140707; border-radius: 32px; padding: 1.4rem; margin: 1rem 0 2rem; text-align: center; border-left: 4px solid #b54a4a;">
+        <p style="font-size: 0.95rem;">🔐 By using the Velvet Aroma Pattern website, you acknowledge that you have read and understood our Cookie Policy. You can manage your preferences anytime. We respect your digital sovereignty as we respect every ingredient.</p>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-contact">
+            <p>📍 <strong>Velvet Aroma Pattern Atelier</strong></p>
+            <p>42 Crimson Lane, Blackstone Quarter,<br>London, UK — EC1V 8AB</p>
+            <p>📞 +44 (0) 20 7946 0138</p>
+            <p>📧 hello@velvetaromapattern.com</p>
+        </div>
+        <div>
+            <p><strong>Legal Hub</strong><br><a href="terms.html">Terms of Service</a><br><a href="privacy.html">Privacy Policy</a><br><a href="cookies.html">Cookie Declaration</a></p>
+        </div>
+        <div>
+            <p><strong>Kitchen Hours</strong><br>Mon-Fri: 9am–6pm GMT<br>Weekend: Private events</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 Velvet Aroma Pattern — All rights reserved. The crimson & black lexicon is protected. Respect the pattern.
+    </div>
+</footer>
+
+<script>
+    (function() {
+        // Simulate cookie consent management in localStorage / cookie setting for demo & UI interaction.
+        // For actual implementation, one would integrate with backend or explicit cookie set/remove.
+        // This provides user feedback and sets a consent cookie "cookie_consent_prefs" accordingly.
+        
+        function setConsentCookie(consentLevel) {
+            // consentLevel: 'all', 'necessary_only', 'preferences'
+            let expiryDate = new Date();
+            expiryDate.setFullYear(expiryDate.getFullYear() + 1);
+            let cookieValue = consentLevel;
+            document.cookie = `cookie_consent_prefs=${cookieValue}; expires=${expiryDate.toUTCString()}; path=/; SameSite=Lax`;
+            // In a real scenario, we would enable/disable analytics scripts accordingly.
+            // For UI demonstration, just show a toast-like notification (alert alternative subtle)
+            let messageDiv = document.createElement('div');
+            messageDiv.innerText = `🍪 Consent updated: ${consentLevel === 'all' ? 'All cookies accepted' : 'Only essential cookies enabled'}. Preferences saved.`;
+            messageDiv.style.position = 'fixed';
+            messageDiv.style.bottom = '20px';
+            messageDiv.style.left = '20px';
+            messageDiv.style.backgroundColor = '#2a1212';
+            messageDiv.style.color = '#fad1d1';
+            messageDiv.style.padding = '0.8rem 1.5rem';
+            messageDiv.style.borderRadius = '40px';
+            messageDiv.style.borderLeft = '4px solid #e63946';
+            messageDiv.style.zIndex = '9999';
+            messageDiv.style.fontSize = '0.9rem';
+            messageDiv.style.backdropFilter = 'blur(10px)';
+            messageDiv.style.boxShadow = '0 4px 12px black';
+            document.body.appendChild(messageDiv);
+            setTimeout(() => { messageDiv.remove(); }, 3500);
+            console.log(`Cookie consent set to ${consentLevel}`);
+        }
+
+        function getConsentCookie() {
+            let match = document.cookie.match(/cookie_consent_prefs=([^;]+)/);
+            return match ? match[1] : null;
+        }
+
+        // Buttons actions
+        const acceptAllBtn = document.getElementById('acceptAllCookiesBtn');
+        const rejectNonEssentialBtn = document.getElementById('rejectNonEssentialBtn');
+        const prefsBtn = document.getElementById('openPreferencesBtn');
+        
+        if (acceptAllBtn) {
+            acceptAllBtn.addEventListener('click', () => {
+                setConsentCookie('all');
+                // In real implementation, enable GA scripts and functional cookies.
+                // Simulate GA opt-in: we would reload or load analytics. For demo, just show.
+                if (typeof gtag === 'undefined') {
+                    console.log("[Demo] Google Analytics would be enabled now.");
+                }
+            });
+        }
+        if (rejectNonEssentialBtn) {
+            rejectNonEssentialBtn.addEventListener('click', () => {
+                setConsentCookie('necessary_only');
+                // would disable non-essential scripts.
+                console.log("[Demo] Non-essential cookies rejected.");
+            });
+        }
+        if (prefsBtn) {
+            prefsBtn.addEventListener('click', () => {
+                // Show a simple advanced preference panel (mock)
+                let currentPref = getConsentCookie() || 'not_set';
+                let userChoice = confirm(`🍪 Cookie Preferences\nCurrent status: ${currentPref}\n\nPress OK to reset to "Necessary Only" (disable analytics) or Cancel to keep current.`);
+                if (userChoice) {
+                    setConsentCookie('necessary_only');
+                } else {
+                    // show options: we can implement a small dialog but confirm is enough for demo.
+                    let advanced = confirm("Would you like to enable analytics cookies? Press OK for ALL cookies, Cancel to keep only essential.");
+                    if (advanced) {
+                        setConsentCookie('all');
+                    } else {
+                        setConsentCookie('necessary_only');
+                    }
+                }
+            });
+        }
+
+        // optional: on page load, read existing cookie and log
+        let existing = getConsentCookie();
+        if(existing) {
+            console.log(`Existing cookie consent: ${existing}`);
+        } else {
+            console.log("No cookie consent preference found. Banner would be shown in production environment.");
+        }
+
+        // smooth anchor scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const hash = this.getAttribute('href');
+                if(hash === "#" || hash === "") return;
+                const target = document.querySelector(hash);
+                if(target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+        
+        // dynamic footer year consistency (just for elegance)
+        const copyrightDiv = document.querySelector('.copyright');
+        if(copyrightDiv && !copyrightDiv.innerHTML.includes('2026')) {
+            const currentYear = new Date().getFullYear();
+            copyrightDiv.innerHTML = `© ${currentYear} Velvet Aroma Pattern — All rights reserved. The crimson & black lexicon is protected. Respect the pattern.`;
+        } else if(copyrightDiv && copyrightDiv.innerHTML.includes('2026')) {
+            // keep original format but if needed, update dynamically but not needed
+        }
+        console.log("Velvet Aroma Pattern | Cookies policy loaded — manage your crumb preferences.");
+    })();
+</script>
+</body>
+</html>

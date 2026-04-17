@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Velvet Aroma Pattern | Privacy & Data Covenant</title>
+    <meta name="description" content="Privacy Policy of Velvet Aroma Pattern — how we collect, use, and protect your data in our red-black culinary sanctum. GDPR compliant.">
+    <meta name="keywords" content="privacy policy, velvet aroma, data protection, gdpr, culinary privacy, red black kitchen">
+    <meta name="author" content="Velvet Aroma Pattern">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0505;
+            background-image: radial-gradient(circle at 10% 20%, rgba(40, 0, 0, 0.5) 0%, #030101 95%);
+            font-family: 'Segoe UI', 'Roboto', 'Merriweather', Georgia, serif;
+            color: #f0e6e6;
+            line-height: 1.55;
+        }
+
+        :root {
+            --velvet-red: #b91c1c;
+            --deep-crimson: #8b0000;
+            --smoke-black: #111111;
+            --charcoal: #1a1a1a;
+            --ruby-glow: #e63946;
+            --text-light: #f9e0e0;
+            --border-gold: #b85c1a;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            background: #1e0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b22222;
+            border-radius: 10px;
+        }
+
+        a {
+            color: #ffa0a0;
+            text-decoration: none;
+            transition: 0.2s;
+            border-bottom: 1px dotted transparent;
+        }
+        a:hover {
+            color: #ffd0d0;
+            border-bottom: 1px solid var(--velvet-red);
+        }
+
+        /* header & nav */
+        .velvet-header {
+            background: #0c0000cc;
+            backdrop-filter: blur(12px);
+            border-bottom: 3px solid var(--velvet-red);
+            padding: 1.2rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.7);
+        }
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+        }
+        .logo h1 {
+            font-size: 1.9rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #f03e3e, #9a1f1f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 4px #2f0000;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #cfa5a5;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            font-weight: 500;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #f0cfcf;
+        }
+        .nav-links a:hover { color: #ff6b6b; }
+
+        .container {
+            max-width: 1300px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* privacy hero */
+        .privacy-hero {
+            background: linear-gradient(125deg, #1f0a0a 0%, #0a0101 100%);
+            border-radius: 48px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            border: 1px solid #882828;
+            box-shadow: 0 20px 30px -12px black;
+            text-align: center;
+        }
+        .privacy-hero h2 {
+            font-size: 2.5rem;
+            color: #ff8787;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 5px #3a0000;
+        }
+        .privacy-hero p {
+            max-width: 750px;
+            margin: 1rem auto 0;
+            font-size: 1.1rem;
+            color: #e7c5c5;
+        }
+
+        /* main policy card */
+        .policy-card {
+            background: #0e0404d0;
+            backdrop-filter: blur(4px);
+            border-radius: 44px;
+            border: 1px solid #aa4c4c;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .policy-card h3 {
+            font-size: 1.9rem;
+            color: #ffa2a2;
+            margin: 1.5rem 0 1rem 0;
+            border-left: 5px solid var(--velvet-red);
+            padding-left: 1rem;
+        }
+        .policy-card h3:first-of-type {
+            margin-top: 0;
+        }
+        .policy-card h4 {
+            font-size: 1.3rem;
+            color: #ffbfbf;
+            margin: 1.2rem 0 0.5rem 0;
+        }
+        .policy-card p {
+            margin: 0.8rem 0;
+            color: #eedddd;
+        }
+        .policy-card ul, .policy-card ol {
+            margin: 0.8rem 0 0.8rem 1.8rem;
+            color: #eacaca;
+        }
+        .policy-card li {
+            margin: 0.5rem 0;
+        }
+        .highlight-box {
+            background: #1e0a0acc;
+            border-left: 4px solid #b91c1c;
+            padding: 1rem 1.5rem;
+            border-radius: 28px;
+            margin: 1.5rem 0;
+            font-style: italic;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            background: #1c0a0a;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #812828;
+            padding: 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .data-table th {
+            background: #3a1212;
+            color: #ffc9c9;
+            font-weight: 700;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 1rem;
+            background: #2a1010;
+            padding: 0.6rem 1.5rem;
+            border-radius: 40px;
+            border: 1px solid #a54545;
+            font-weight: 500;
+        }
+        .back-link:hover {
+            background: #4a1a1a;
+        }
+
+        footer {
+            background: #050000;
+            border-top: 3px solid var(--velvet-red);
+            padding: 2rem 1.5rem;
+            margin-top: 3rem;
+            font-size: 0.95rem;
+        }
+        .footer-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .footer-contact {
+            background: #1e0808;
+            padding: 0.8rem 1.5rem;
+            border-radius: 38px;
+            font-weight: 500;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 1.8rem;
+            color: #ab7b7b;
+        }
+        @media (max-width: 680px) {
+            .container {
+                padding: 0 1rem;
+            }
+            .policy-card {
+                padding: 1.5rem;
+            }
+            .privacy-hero h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="velvet-header">
+    <div class="header-container">
+        <div class="logo">
+            <h1>✦ VELVET AROMA PATTERN ✦</h1>
+            <p>where crimson spice meets obsidian flavour</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html" style="color:#ff7b7b; border-bottom:2px solid #b91c1c;">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<main class="container">
+    <!-- Hero section -->
+    <div class="privacy-hero">
+        <h2>📜 PRIVACY COVENANT</h2>
+        <p>Your data is handled with the same reverence we give to our rarest spices. This policy explains how Velvet Aroma Pattern collects, uses, and safeguards your information within our red-black kitchen.</p>
+    </div>
+
+    <div class="policy-card">
+        <h3>1. Who We Are & The Sanctum</h3>
+        <p><strong>Velvet Aroma Pattern</strong> (referred to as “the Atelier”, “we”, “us”, or “our”) operates from 42 Crimson Lane, Blackstone Quarter, London, EC1V 8AB, United Kingdom. This privacy policy applies to all interactions with our website (www.velvetaromapattern.com), including recipe submissions, newsletters, contact forms, and community engagements. We act as the data controller for your personal information under UK GDPR and applicable data protection laws.</p>
+        
+        <div class="highlight-box">
+            🕯️ <strong>Our Pledge:</strong> We never sell your personal data. Like a secret family recipe, your information stays within our atelier walls — used only to enrich your culinary journey.
+        </div>
+
+        <h3>2. What Personal Data We Collect</h3>
+        <p>To provide you with the Crimson experience, we may collect the following categories of information:</p>
+        <table class="data-table">
+            <thead>
+                <tr><th>Category</th><th>Examples</th><th>Legal Basis (GDPR)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Identity Data</td><td>Full name, nom de cuisine, username</td><td>Contract / Legitimate Interest</td></tr>
+                <tr><td>Contact Data</td><td>Email address, phone number, postal address (for event bookings)</td><td>Consent / Performance of services</td></tr>
+                <tr><td>Technical Data</td><td>IP address, browser type, device info, cookies</td><td>Legitimate Interest (site security & analytics)</td></tr>
+                <tr><td>Recipe & Interaction Data</td><td>Submitted recipes, inquiries, feedback, favorite flavor profiles</td><td>Consent / Contractual necessity</td></tr>
+                <tr><td>Marketing Preferences</td><td>Newsletter subscriptions, crimson digest opt-in</td><td>Consent</td></tr>
+            </tbody>
+        </table>
+        <p>We never intentionally collect sensitive data (e.g., health, political views). If you share such information voluntarily in messages, we will treat it confidentially.</p>
+
+        <h3>3. How We Use Your Information</h3>
+        <p>Your data serves the sacred purpose of enhancing the red-black community. Typical uses include:</p>
+        <ul>
+            <li>✦ Responding to inquiries sent via our contact form or email (e.g., recipe questions, collaboration proposals).</li>
+            <li>✦ Managing recipe submissions and featuring selected contributions on our pattern archive with proper credit.</li>
+            <li>✦ Sending administrative updates (e.g., policy changes, workshop confirmations) and, with your consent, our monthly “Crimson Letter” newsletter.</li>
+            <li>✦ Improving our website’s performance, security, and user experience through anonymized analytics.</li>
+            <li>✦ Processing privacy or data subject access requests.</li>
+        </ul>
+        <p>We retain your data only as long as necessary: contact requests are kept for 18 months; newsletter data until you unsubscribe; recipe contributions indefinitely (unless you request removal).</p>
+
+        <h3>4. Cookies & Similar Technologies</h3>
+        <p>Our site uses essential and functional cookies to ensure proper navigation and remember preferences (like dark mode, if implemented). We also employ analytical cookies (first-party, anonymized) to count visits and track popular recipe pages. Third-party cookies are limited and only used for embedded content (e.g., optional video tours). You can manage cookie settings via our <a href="cookies.html">Cookie Policy</a> page or your browser controls. By continuing to browse, you agree to our use of necessary cookies.</p>
+
+        <h3>5. How We Share Your Data</h3>
+        <p>We respect the intimacy of your data. Only the following limited disclosures occur:</p>
+        <ul>
+            <li><strong>Service Providers:</strong> Trusted partners who help operate our website (e.g., secure hosting, email delivery). They are bound by strict confidentiality agreements and cannot use your data for any other purpose.</li>
+            <li><strong>Legal Obligations:</strong> If required by law or to protect the rights, property, or safety of Velvet Aroma Pattern, our users, or others.</li>
+            <li><strong>Community Features:</strong> If you submit a public recipe that is selected for the archive, your chosen nom de cuisine and recipe details become publicly visible on the site — with your explicit permission.</li>
+        </ul>
+        <p>We never sell, rent, or trade your personal information to third parties for marketing purposes.</p>
+
+        <div class="highlight-box">
+            🔐 <strong>International Transfers:</strong> Our servers are based in the UK/EU. If you access from outside these regions, your data may be transferred and stored in accordance with this policy. We ensure adequate safeguards (e.g., Standard Contractual Clauses) are in place.
+        </div>
+
+        <h3>6. Your Data Rights (GDPR & UK Law)</h3>
+        <p>As a data subject, you hold powerful rights over your personal information. Depending on your location, you may exercise:</p>
+        <ul>
+            <li><strong>Right to Access:</strong> Obtain a copy of the data we hold about you.</li>
+            <li><strong>Right to Rectification:</strong> Correct inaccurate or incomplete data.</li>
+            <li><strong>Right to Erasure (“Right to be Forgotten”):</strong> Request deletion of your data under certain circumstances.</li>
+            <li><strong>Right to Restrict Processing:</strong> Limit how we use your data.</li>
+            <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format.</li>
+            <li><strong>Right to Object:</strong> Object to processing based on legitimate interests or direct marketing.</li>
+            <li><strong>Right to Withdraw Consent:</strong> Anytime for consent-based processing (e.g., newsletters).</li>
+        </ul>
+        <p>To exercise any of these rights, please contact our Data Keeper via <strong>privacy@velvetaromapattern.com</strong> or by postal mail (address above). We will respond within 30 days. You also have the right to lodge a complaint with the UK Information Commissioner’s Office (ICO).</p>
+
+        <h3>7. Security Measures: The Obsidian Vault</h3>
+        <p>We implement technical and organizational measures to protect your data against unauthorized access, loss, or alteration. This includes SSL encryption, firewalls, restricted access to personal data, and regular security reviews. However, no internet transmission is 100% secure; we encourage you to protect your credentials and avoid sharing sensitive information via unsecured channels.</p>
+
+        <h3>8. Children’s Privacy</h3>
+        <p>Our website and culinary content are intended for a general audience (minimum age 16). We do not knowingly collect data from children under 16. If you believe a child has provided us with personal information, please contact us immediately, and we will delete it.</p>
+
+        <h3>9. Third-Party Links & Embeds</h3>
+        <p>Occasionally, our site may contain links to external platforms (e.g., recipe videos hosted on Vimeo, or social media handles). Those websites have their own privacy policies, and we assume no responsibility for their practices. We encourage you to read their policies before interacting.</p>
+
+        <h3>10. Updates to This Privacy Covenant</h3>
+        <p>We may revise this policy from time to time to reflect changes in our practices or legal requirements. The “Last Updated” date at the bottom indicates when the latest version was published. Significant changes will be notified via a prominent notice on our website or by email (if we have your address). Your continued use after modifications constitutes acceptance of the updated policy.</p>
+
+        <h3>11. Contact Our Data Guardian</h3>
+        <p>For any privacy-related questions, to exercise your rights, or if you have concerns about how your data is handled, please reach out to our dedicated Data Protection Officer:</p>
+        <p>📧 <strong>privacy@velvetaromapattern.com</strong><br>
+        📍 Velvet Aroma Pattern – Attn: Data Keeper, 42 Crimson Lane, Blackstone Quarter, London, EC1V 8AB, United Kingdom.<br>
+        📞 +44 (0) 20 7946 0138 (ask for privacy office).</p>
+        
+        <div class="highlight-box">
+            🌙 <strong>Final Reverence:</strong> Your trust is the most precious ingredient in our kitchen. We will always honor it with transparency, care, and the same intensity we give to crafting red-black recipes.
+        </div>
+
+        <p style="margin-top: 2rem; font-size: 0.9rem; text-align: right;"><em>Last updated: 14 April 2026 — Version 2.1 (Crimson Codex)</em></p>
+        <a href="contact.html" class="back-link">⌘ Return to the Atelier Door ⌘</a>
+    </div>
+
+    <!-- extra decorative element: summary of recipe terms (enhancing uniqueness) -->
+    <div style="background: #140808; border-radius: 32px; padding: 1.8rem; text-align: center; margin: 1rem 0 2rem 0; border: 1px solid #aa4040;">
+        <p style="font-size: 0.9rem;">🍷 <strong>Index terms integration:</strong> This privacy page is part of the Velvet Aroma Pattern semantic library — includes <strong>data covenant, crimson clause, GDPR spice, red-black retention</strong>. Over 260+ culinary-legal keywords defined across our domain.</p>
+        <p style="margin-top: 0.5rem; font-style: italic;">For a full index of terms, please visit our homepage or the Terms of Privacy page.</p>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-contact">
+            <p>📍 <strong>Velvet Aroma Pattern Atelier</strong></p>
+            <p>42 Crimson Lane, Blackstone Quarter,<br>London, UK — EC1V 8AB</p>
+            <p>📞 +44 (0) 20 7946 0138</p>
+            <p>📧 hello@velvetaromapattern.com</p>
+            <p>🔒 Privacy inquiries: privacy@velvetaromapattern.com</p>
+        </div>
+        <div>
+            <p><strong>Navigate</strong><br><a href="index.html#index-terms">Index Terms</a><br><a href="privacy.html">Privacy Policy</a><br><a href="cookies.html">Cookies Policy</a><br><a href="contact.html">Contact Atelier</a></p>
+        </div>
+        <div>
+            <p><strong>Hours</strong><br>Mon-Fri: 9am–6pm GMT<br>Weekend: Culinary events by appt.</p>
+            <p><strong>Data Guardian</strong><br>Available weekdays</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 Velvet Aroma Pattern — All rights reserved. Recipes, patterns, and privacy charter are unique to the red-black culinary covenant.
+    </div>
+</footer>
+
+<!-- smooth scroll for any anchor links -->
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if(targetId === "#" || targetId === "") return;
+            const targetElem = document.querySelector(targetId);
+            if(targetElem) {
+                e.preventDefault();
+                targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+</body>
+</html>

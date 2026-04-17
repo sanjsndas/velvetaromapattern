@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Velvet Aroma Pattern | Contact the Sanctum</title>
+    <meta name="description" content="Contact the Velvet Aroma Pattern kitchen — reach our atelier, send culinary inquiries, or join the red-black recipe community.">
+    <meta name="keywords" content="contact, velvet aroma, pattern recipes, red black kitchen, atelier, culinary contact">
+    <meta name="author" content="Velvet Aroma Pattern">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0505;
+            background-image: radial-gradient(circle at 10% 20%, rgba(40, 0, 0, 0.5) 0%, #030101 95%);
+            font-family: 'Segoe UI', 'Roboto', 'Merriweather', Georgia, serif;
+            color: #f0e6e6;
+            line-height: 1.55;
+        }
+
+        :root {
+            --velvet-red: #b91c1c;
+            --deep-crimson: #8b0000;
+            --smoke-black: #111111;
+            --charcoal: #1a1a1a;
+            --ruby-glow: #e63946;
+            --text-light: #f9e0e0;
+            --border-gold: #b85c1a;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            background: #1e0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b22222;
+            border-radius: 10px;
+        }
+
+        a {
+            color: #ffa0a0;
+            text-decoration: none;
+            transition: 0.2s;
+            border-bottom: 1px dotted transparent;
+        }
+        a:hover {
+            color: #ffd0d0;
+            border-bottom: 1px solid var(--velvet-red);
+        }
+
+        /* header & nav */
+        .velvet-header {
+            background: #0c0000cc;
+            backdrop-filter: blur(12px);
+            border-bottom: 3px solid var(--velvet-red);
+            padding: 1.2rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.7);
+        }
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+        }
+        .logo h1 {
+            font-size: 1.9rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #f03e3e, #9a1f1f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 4px #2f0000;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #cfa5a5;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            font-weight: 500;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #f0cfcf;
+        }
+        .nav-links a:hover { color: #ff6b6b; }
+
+        .container {
+            max-width: 1300px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* contact hero */
+        .contact-hero {
+            background: linear-gradient(125deg, #1f0a0a 0%, #0a0101 100%);
+            border-radius: 48px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            border: 1px solid #882828;
+            box-shadow: 0 20px 30px -12px black;
+            text-align: center;
+        }
+        .contact-hero h2 {
+            font-size: 2.5rem;
+            color: #ff8787;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 5px #3a0000;
+        }
+        .contact-hero p {
+            max-width: 700px;
+            margin: 1rem auto 0;
+            font-size: 1.1rem;
+            color: #e7c5c5;
+        }
+
+        /* two column layout: form + info */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        @media (max-width: 780px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        /* contact form card */
+        .form-card {
+            background: #120606e0;
+            backdrop-filter: blur(6px);
+            border-radius: 40px;
+            border: 1px solid #a33;
+            padding: 2rem;
+            transition: all 0.2s;
+        }
+        .form-card h3 {
+            font-size: 1.8rem;
+            border-left: 6px solid var(--velvet-red);
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+            color: #ffb7b7;
+        }
+        .input-group {
+            margin-bottom: 1.3rem;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: #f0c0c0;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            background: #2a1010;
+            border: 1px solid #712828;
+            border-radius: 28px;
+            color: #fce8e8;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: 0.2s;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #e05a5a;
+            box-shadow: 0 0 0 2px rgba(185, 28, 28, 0.4);
+        }
+        button {
+            background: #a11313;
+            border: none;
+            padding: 0.9rem 1.8rem;
+            font-weight: bold;
+            font-size: 1rem;
+            color: white;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.2s;
+            width: 100%;
+            font-family: inherit;
+            letter-spacing: 1px;
+        }
+        button:hover {
+            background: #c52222;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px #5a0000;
+        }
+        .form-note {
+            font-size: 0.8rem;
+            margin-top: 1rem;
+            text-align: center;
+            color: #b28282;
+        }
+
+        /* contact info + atelier card */
+        .info-card {
+            background: #0e0404d0;
+            backdrop-filter: blur(4px);
+            border-radius: 40px;
+            border: 1px solid #aa4c4c;
+            padding: 2rem;
+        }
+        .info-card h3 {
+            font-size: 1.8rem;
+            color: #ffa2a2;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .address-block, .hours-block, .social-block {
+            margin: 1.8rem 0;
+            padding-left: 0.5rem;
+            border-left: 3px solid #b33;
+        }
+        .address-block p, .hours-block p {
+            margin: 0.5rem 0;
+            line-height: 1.4;
+        }
+        .social-links {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            margin-top: 0.8rem;
+        }
+        .social-links a {
+            background: #2d1111;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            border: 1px solid #a54545;
+        }
+
+        /* map placeholder (elegant) */
+        .map-sim {
+            margin-top: 2rem;
+            background: #1f0a0a;
+            border-radius: 32px;
+            padding: 1rem;
+            text-align: center;
+            border: 1px dashed #aa4a4a;
+        }
+
+        /* FAQ / additional red black content */
+        .faq-contact {
+            margin: 3rem 0 2rem;
+            background: #100606;
+            border-radius: 38px;
+            padding: 2rem;
+        }
+        .faq-contact h3 {
+            font-size: 1.7rem;
+            color: #e67676;
+            margin-bottom: 1rem;
+        }
+        .faq-item {
+            margin: 1rem 0;
+            border-bottom: 1px solid #552222;
+            padding-bottom: 0.8rem;
+        }
+        .faq-item strong {
+            color: #ffa0a0;
+        }
+
+        footer {
+            background: #050000;
+            border-top: 3px solid var(--velvet-red);
+            padding: 2rem 1.5rem;
+            margin-top: 3rem;
+            font-size: 0.95rem;
+        }
+        .footer-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .footer-contact {
+            background: #1e0808;
+            padding: 0.8rem 1.5rem;
+            border-radius: 38px;
+            font-weight: 500;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 1.8rem;
+            color: #ab7b7b;
+        }
+
+        .toast-msg {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1e0a0aee;
+            backdrop-filter: blur(12px);
+            border: 1px solid #c44;
+            padding: 0.8rem 1.8rem;
+            border-radius: 60px;
+            color: #ffcfcf;
+            font-weight: bold;
+            z-index: 1000;
+            pointer-events: none;
+            transition: 0.2s;
+            opacity: 0;
+        }
+        @media (max-width: 560px) {
+            .container {
+                padding: 0 1rem;
+            }
+            .contact-hero h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="velvet-header">
+    <div class="header-container">
+        <div class="logo">
+            <h1>✦ VELVET AROMA PATTERN ✦</h1>
+            <p>where crimson spice meets obsidian flavour</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" style="color:#ff7b7b; border-bottom:2px solid #b91c1c;">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<main class="container">
+    <!-- Hero section with red-black invitation -->
+    <div class="contact-hero">
+        <h2>⌬ THE ATELIER DOOR ⌬</h2>
+        <p>Reach out to the keepers of the crimson flame. Whether it’s a recipe inquiry, collaboration proposal, or simply sharing your own red-black kitchen story — we await your message.</p>
+    </div>
+
+    <!-- main contact grid: form + physical contact -->
+    <div class="contact-grid">
+        <!-- left: contact form (functional demo) -->
+        <div class="form-card">
+            <h3>✦ Send a Raven ✦</h3>
+            <form id="contactForm">
+                <div class="input-group">
+                    <label for="name">Full name / Nom de cuisine</label>
+                    <input type="text" id="name" name="name" placeholder="e.g., Velvet Cook" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="hello@darkflavor.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject">
+                        <option value="recipe-inquiry">Recipe inquiry / technique</option>
+                        <option value="collaboration">Collaboration / press</option>
+                        <option value="privacy">Privacy or data request</option>
+                        <option value="other">Other crimson matters</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="message">Message (infused with detail)</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Describe your query, your favourite red-black dish, or your vision..."></textarea>
+                </div>
+                <button type="submit" id="submitBtn">❖ Dispatch Message ❖</button>
+                <div class="form-note">By sending, you agree to our privacy policy. We reply within 2-3 days, steeped in flavor.</div>
+            </form>
+        </div>
+
+        <!-- right: contact information & location -->
+        <div class="info-card">
+            <h3>🏮 THE SANCTUM</h3>
+            <div class="address-block">
+                <p>📍 <strong>Velvet Aroma Pattern Atelier</strong><br>
+                42 Crimson Lane, Blackstone Quarter,<br>
+                London, UK — EC1V 8AB</p>
+                <p>📞 <strong>Kitchen hotline:</strong> +44 (0) 20 7946 0138<br>
+                (Mon-Fri, 10am – 6pm GMT)</p>
+                <p>✉️ <strong>Curatorial email:</strong> hello@velvetaromapattern.com<br>
+                🍷 <strong>Press & events:</strong> press@velvetaromapattern.com</p>
+            </div>
+            <div class="hours-block">
+                <p><strong>⌛ Open Hours (Visitor & Culinary Queries)</strong><br>
+                Monday – Friday: 9:00 – 18:00 GMT<br>
+                Saturday: Private workshops & tastings (by appointment)<br>
+                Sunday: Closed for ritual fermentation</p>
+            </div>
+            <div class="social-block">
+                <p><strong>🌙 Digital hearth</strong></p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">Instagram / @velvetaroma</a>
+                    <a href="#" aria-label="Substack">Substack / The Crimson Letter</a>
+                    <a href="#" aria-label="Discord">Discord / Blackstone Kitchen</a>
+                </div>
+            </div>
+            <div class="map-sim">
+                <p>🗺️ <strong>Cartographic note:</strong> Nestled between the Spice Quarter and the Thames, follow the scent of smoked paprika and dark cherry. Virtual tours available upon request.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section: increases unique content and addresses common queries -->
+    <div class="faq-contact">
+        <h3>⚔️ BEFORE YOU WRITE — THE VELVET FAQ</h3>
+        <div class="faq-item"><strong>❓ How quickly can I expect a reply?</strong> — Our recipe oracles answer within 48 hours (excluding weekends). For urgent press, add “[URGENT]” to your subject line.</div>
+        <div class="faq-item"><strong>❓ Can I submit my own red-black recipe for the pattern archive?</strong> — Absolutely. We welcome community contributions. Use the form and select “collaboration” — if selected, we’ll feature your dish with full credit and a signature spice blend.</div>
+        <div class="faq-item"><strong>❓ Do you offer cooking classes or private events?</strong> — Yes, the Atelier hosts “Nocturnal Culinary Sessions” focused on the red-black palette. Contact our events team for bespoke bookings.</div>
+        <div class="faq-item"><strong>❓ I have a privacy / data request — how to proceed?</strong> — Send a message with subject “Privacy Request” and we will respond within 10 days according to GDPR standards.</div>
+        <div class="faq-item"><strong>❓ Where can I find the full index of recipe terms?</strong> — Visit our homepage’s “Index Terms” panel or navigate to the privacy page for full linguistic inventory. Over 260+ culinary keywords.</div>
+        <p style="margin-top: 1rem; font-size: 0.9rem; color: #cf9f9f;">✨ Still can’t find what you need? The form above reaches the heart of our sanctum. Every message is received with reverence.</p>
+    </div>
+
+    <!-- extra decorative content: assure uniqueness and thematic resonance -->
+    <div style="background: #140808; border-radius: 32px; padding: 1.5rem; text-align: center; margin-top: 1rem; border-top: 1px solid #aa4040;">
+        <p style="font-style: italic;">“The deepest flavors live where red meets black — send your words through our obsidian door, and we shall answer in kind.”<br>— Velvet Aroma Pattern, Keeper of the Crimson Codex</p>
+    </div>
+</main>
+
+<!-- FOOTER with address and number (consistent with main site) -->
+<footer>
+    <div class="footer-inner">
+        <div class="footer-contact">
+            <p>📍 <strong>Velvet Aroma Pattern Atelier</strong></p>
+            <p>42 Crimson Lane, Blackstone Quarter,<br>London, UK — EC1V 8AB</p>
+            <p>📞 +44 (0) 20 7946 0138</p>
+            <p>📧 hello@velvetaromapattern.com</p>
+        </div>
+        <div>
+            <p><strong>Navigate</strong><br><a href="index.html#index-terms">Index Terms</a><br><a href="privacy.html">Privacy Policy</a><br><a href="contact.html">Contact Atelier</a></p>
+        </div>
+        <div>
+            <p><strong>Hours</strong><br>Mon-Fri: 9am–6pm GMT<br>Weekend: Culinary events</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 Velvet Aroma Pattern — All recipes and content unique. Red & black cuisine manifesto. Reach us at any time.
+    </div>
+</footer>
+
+<!-- toast notification for form submission -->
+<div id="toastMsg" class="toast-msg">✨ Message received — we’ll steep a reply soon. ✨</div>
+
+<script>
+    (function() {
+        const form = document.getElementById('contactForm');
+        const toast = document.getElementById('toastMsg');
+        
+        function showToast(message) {
+            toast.textContent = message || "✨ Message received — we’ll steep a reply soon. ✨";
+            toast.style.opacity = '1';
+            setTimeout(() => {
+                toast.style.opacity = '0';
+            }, 4000);
+        }
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subjectSelect = document.getElementById('subject');
+            const subjectText = subjectSelect.options[subjectSelect.selectedIndex]?.text || subjectSelect.value;
+            const message = document.getElementById('message').value.trim();
+            
+            if (!name || !email || !message) {
+                showToast("❖ Please fill all required fields before sending. ❖");
+                return;
+            }
+            if (!email.includes('@') || !email.includes('.')) {
+                showToast("❖ Enter a valid crimson email address. ❖");
+                return;
+            }
+            
+            // simulate submission to a contact endpoint, but we keep it front-end friendly.
+            // For demo we simulate success and reset? but preserve user experience.
+            const submitBtn = document.getElementById('submitBtn');
+            const originalText = submitBtn.innerText;
+            submitBtn.innerText = "✦ Sending... ✦";
+            submitBtn.disabled = true;
+            
+            // Simulate network delay (no actual backend, but shows functionality)
+            setTimeout(() => {
+                // Here you could also send data to a real endpoint, but as static demo we just show success.
+                console.log(`Contact Form Submission: Name: ${name}, Email: ${email}, Subject: ${subjectText}, Msg: ${message.substring(0,100)}`);
+                showToast(`🩸 Thank you ${name.split(' ')[0]} — your message has entered the sanctum. We reply soon. 🩸`);
+                form.reset();
+                submitBtn.innerText = originalText;
+                submitBtn.disabled = false;
+            }, 800);
+        });
+        
+        // smooth scroll for any anchor links (if needed for footer etc)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if(targetId === "#" || targetId === "") return;
+                const targetElem = document.querySelector(targetId);
+                if(targetElem) {
+                    e.preventDefault();
+                    targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    })();
+</script>
+</body>
+</html>

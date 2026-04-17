@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Sanctum Terms & Covenants | Velvet Aroma Pattern</title>
+    <meta name="description" content="Read the Terms of Service and Covenants for the Velvet Aroma Pattern kitchen. Legal guidelines for using our red-black recipes, community conduct, and atelier policies.">
+    <meta name="keywords" content="terms of service, velvet aroma, pattern covenants, red black kitchen, legal terms, atelier policy, community guidelines">
+    <meta name="author" content="Velvet Aroma Pattern">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0505;
+            background-image: radial-gradient(circle at 15% 30%, rgba(45, 0, 0, 0.6) 0%, #020000 98%);
+            font-family: 'Segoe UI', 'Roboto', 'Merriweather', Georgia, serif;
+            color: #f0e2e2;
+            line-height: 1.55;
+        }
+
+        :root {
+            --velvet-red: #b91c1c;
+            --deep-crimson: #8b0000;
+            --smoke-black: #111111;
+            --charcoal: #1a1a1a;
+            --ruby-glow: #e63946;
+            --text-light: #f9e0e0;
+            --border-gold: #b85c1a;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            background: #1e0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b22222;
+            border-radius: 10px;
+        }
+
+        a {
+            color: #ffa0a0;
+            text-decoration: none;
+            transition: 0.2s;
+            border-bottom: 1px dotted transparent;
+        }
+        a:hover {
+            color: #ffd0d0;
+            border-bottom: 1px solid var(--velvet-red);
+        }
+
+        /* header & nav */
+        .velvet-header {
+            background: #0c0000cc;
+            backdrop-filter: blur(12px);
+            border-bottom: 3px solid var(--velvet-red);
+            padding: 1.2rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.7);
+        }
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+        }
+        .logo h1 {
+            font-size: 1.9rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #f03e3e, #9a1f1f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 4px #2f0000;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #cfa5a5;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            font-weight: 500;
+            list-style: none;
+        }
+        .nav-links a {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #f0cfcf;
+        }
+        .nav-links a:hover { color: #ff6b6b; }
+
+        .container {
+            max-width: 1300px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Terms hero */
+        .terms-hero {
+            background: linear-gradient(135deg, #1d0909 0%, #080101 100%);
+            border-radius: 48px;
+            padding: 2rem 2.5rem;
+            margin-bottom: 2.5rem;
+            border: 1px solid #9a3a3a;
+            box-shadow: 0 20px 28px -10px black;
+            text-align: center;
+        }
+        .terms-hero h2 {
+            font-size: 2.6rem;
+            color: #ff8a8a;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 6px #3f0000;
+        }
+        .terms-hero p {
+            max-width: 760px;
+            margin: 1rem auto 0;
+            font-size: 1.1rem;
+            color: #e0bcbc;
+        }
+
+        /* main legal content card */
+        .terms-card {
+            background: #120606e5;
+            backdrop-filter: blur(5px);
+            border-radius: 48px;
+            border: 1px solid #b34b4b;
+            padding: 2rem 2.2rem;
+            margin-bottom: 2.5rem;
+            transition: all 0.2s;
+        }
+        .terms-card h3 {
+            font-size: 1.9rem;
+            color: #ffb3b3;
+            border-left: 7px solid var(--velvet-red);
+            padding-left: 1.2rem;
+            margin: 1.5rem 0 1rem 0;
+        }
+        .terms-card h3:first-of-type {
+            margin-top: 0;
+        }
+        .terms-card h4 {
+            font-size: 1.3rem;
+            color: #f2b0b0;
+            margin: 1.2rem 0 0.5rem 0;
+            font-weight: 600;
+        }
+        .terms-card p, .terms-card li {
+            margin-bottom: 0.85rem;
+            color: #f2dede;
+        }
+        .terms-card ul, .terms-card ol {
+            margin: 0.8rem 0 1rem 1.8rem;
+        }
+        .terms-card li {
+            margin-bottom: 0.4rem;
+        }
+        .legal-highlight {
+            background: #2a0e0e;
+            padding: 0.1rem 0.4rem;
+            border-radius: 12px;
+            font-weight: 500;
+            color: #ffb7b7;
+            border-left: 2px solid #c44;
+        }
+        .signature-block {
+            margin-top: 2.5rem;
+            padding: 1.5rem;
+            background: #1f0808;
+            border-radius: 32px;
+            text-align: center;
+            font-style: italic;
+            border: 1px dashed #bd5a5a;
+        }
+        .update-stamp {
+            font-size: 0.85rem;
+            text-align: right;
+            border-top: 1px solid #883333;
+            padding-top: 1.2rem;
+            margin-top: 2rem;
+            color: #c18f8f;
+        }
+
+        /* additional navigation / related policies */
+        .policy-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0 1rem;
+        }
+        .policy-links a {
+            background: #1d0a0a;
+            padding: 0.5rem 1.4rem;
+            border-radius: 60px;
+            font-size: 0.9rem;
+            border: 1px solid #ac4c4c;
+            transition: 0.2s;
+        }
+        .policy-links a:hover {
+            background: #4a1717;
+            border-color: #e06e6e;
+        }
+
+        footer {
+            background: #050000;
+            border-top: 3px solid var(--velvet-red);
+            padding: 2rem 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.95rem;
+        }
+        .footer-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .footer-contact {
+            background: #1e0808;
+            padding: 0.8rem 1.5rem;
+            border-radius: 38px;
+            font-weight: 500;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 1.8rem;
+            color: #ab7b7b;
+        }
+
+        @media (max-width: 680px) {
+            .container {
+                padding: 0 1.2rem;
+            }
+            .terms-card {
+                padding: 1.5rem;
+            }
+            .terms-hero h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="velvet-header">
+    <div class="header-container">
+        <div class="logo">
+            <h1>✦ VELVET AROMA PATTERN ✦</h1>
+            <p>where crimson spice meets obsidian flavour</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html" style="color:#ff7b7b; border-bottom:2px solid #b91c1c;">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<main class="container">
+    <div class="terms-hero">
+        <h2>📜 THE SANCTUM COVENANTS</h2>
+        <p>Terms of Service & User Covenants — By entering the Velvet Aroma Pattern digital kitchen, you agree to honor the red-black code. Read the full terms below before accessing recipes, forums, or submitting any content.</p>
+    </div>
+
+    <div class="terms-card">
+        <h3>1. ACCEPTANCE OF TERMS</h3>
+        <p>Welcome to Velvet Aroma Pattern (“we”, “us”, “the Atelier”). These Terms of Service (“Terms”) constitute a legally binding agreement between you and Velvet Aroma Pattern regarding your use of the website <strong>www.velvetaromapattern.com</strong> (the “Site”), including all recipe indexes, community boards, newsletters, and any interactive features. By accessing or using the Site in any manner (browsing, submitting a contact form, downloading recipe cards, or joining our events), you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree, you must immediately discontinue use of the Site.</p>
+
+        <h3>2. THE RED-BLACK COMMUNITY GUIDELINES</h3>
+        <p>Our kitchen thrives on mutual respect and creative exchange. When interacting with other users or posting content (such as recipe variations, comments, or culinary stories), you agree to abide by the following:</p>
+        <ul>
+            <li>✧ <strong>Respectful Discourse:</strong> No harassment, hate speech, or derogatory remarks based on race, ethnicity, gender, or culinary preferences.</li>
+            <li>✧ <strong>Original Creations:</strong> You retain ownership of your submitted recipes, but grant Velvet Aroma Pattern a non-exclusive, royalty-free license to feature, adapt, or promote them with proper attribution.</li>
+            <li>✧ <strong>No Harmful Content:</strong> Do not share malicious code, spam, false information, or content that violates applicable laws.</li>
+            <li>✧ <strong>Culinary Integrity:</strong> While we celebrate experimentation, we discourage the promotion of unsafe food practices. Any dangerous preparation methods may be removed.</li>
+        </ul>
+        <p>We reserve the right to moderate, remove, or reject any user-generated content that violates these covenants, and in severe cases, terminate access to community features.</p>
+
+        <h3>3. INTELLECTUAL PROPERTY & RECIPE USAGE</h3>
+        <p>All content on the Site — including but not limited to recipe texts, photography, video tutorials, flavor notes, “Pattern Index” terminology, logos, and graphic elements — is the exclusive property of Velvet Aroma Pattern or its content creators and is protected by international copyright and trademark laws. You may:</p>
+        <ul>
+            <li>✔️ Print or save recipes for personal, non-commercial use in your home kitchen.</li>
+            <li>✔️ Share links to our recipes on social media, provided you give clear credit and do not replicate the full recipe text verbatim.</li>
+            <li>❌ Republish, sell, or redistribute substantial portions of our recipe collection without prior written permission.</li>
+            <li>❌ Use our trademarks “Velvet Aroma Pattern”, “Red-Black Kitchen”, “Crimson Codex” in a way that suggests endorsement or affiliation without consent.</li>
+        </ul>
+        <p>For media or commercial inquiries regarding recipe licensing, please contact us at <a href="mailto:press@velvetaromapattern.com">press@velvetaromapattern.com</a>.</p>
+
+        <h3>4. SUBMISSIONS & USER CONTENT</h3>
+        <p>When you submit any material to the Atelier — whether via the contact form, email, or future community boards — you represent that you have all necessary rights to that material. By submitting, you grant Velvet Aroma Pattern a worldwide, perpetual, irrevocable, royalty-free license to use, reproduce, modify, adapt, publish, and display such content in connection with the Site and our promotional efforts. However, we will always provide attribution whenever reasonably possible. If you wish to keep a specific recipe private, please do not submit it publicly. You also agree that your submissions will not violate third-party rights or contain unlawful material.</p>
+
+        <h3>5. PRIVACY & DATA HANDLING</h3>
+        <p>Your privacy is paramount. Our collection and processing of personal data (such as name, email, or IP address) is governed by our <a href="privacy.html">Privacy Policy</a> and <a href="cookies.html">Cookies Policy</a>, which are incorporated into these Terms by reference. By using the Site, you consent to such processing and warrant that all data you provide is accurate. We never sell personal data to third parties; we only share data as required to operate the website (e.g., analytics, email delivery) or by law.</p>
+
+        <h3>6. DISCLAIMER OF WARRANTIES</h3>
+        <p>The content on Velvet Aroma Pattern is provided for informational and entertainment purposes only. While we strive for accuracy, we do not warrant that recipe results will be consistent or that the information is error-free. <strong>All recipes and techniques are followed at your own risk.</strong> We are not liable for any allergic reactions, kitchen injuries, or other damages resulting from the use of our culinary suggestions. The Site is offered “as is” without warranties of merchantability, fitness for a particular purpose, or non-infringement.</p>
+
+        <h3>7. LIMITATION OF LIABILITY</h3>
+        <p>To the fullest extent permitted by law, Velvet Aroma Pattern, its owners, affiliates, or contributors shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation loss of profits, data, or goodwill, arising from (i) your use or inability to use the Site, (ii) any conduct or content of any third party on the Site, (iii) unauthorized access to or alteration of your transmissions. In jurisdictions that do not allow the exclusion of certain warranties, liability is limited to the maximum extent permissible. Our total aggregate liability shall not exceed £100 GBP.</p>
+
+        <h3>8. INDEMNIFICATION</h3>
+        <p>You agree to defend, indemnify, and hold harmless Velvet Aroma Pattern, its employees, contractors, and agents from any claims, liabilities, damages, losses, and expenses, including reasonable legal fees, arising out of or in any way connected with your violation of these Terms, your use of the Site, or your infringement of any third-party rights.</p>
+
+        <h3>9. THIRD-PARTY LINKS & SERVICES</h3>
+        <p>The Site may contain links to external websites (e.g., ingredient suppliers, cookware shops) for your convenience. We do not endorse or assume responsibility for the content or practices of those third-party sites. Please review their terms before engaging. Additionally, any social media features or embedded content are subject to their own platform policies.</p>
+
+        <h3>10. MODIFICATIONS TO THE TERMS</h3>
+        <p>We reserve the right to update or change these Terms at any time. If we make material changes, we will notify you by posting the revised date at the top of this page or via email (if you have subscribed). Continued use of the Site after any such changes constitutes acceptance of the new Terms. It is your responsibility to review this page periodically.</p>
+
+        <h3>11. TERMINATION & SUSPENSION</h3>
+        <p>We may terminate or suspend your access to the Site immediately, without prior notice, for conduct that we believe violates these Terms or is harmful to other users. Upon termination, your right to use the Site ceases, but provisions regarding intellectual property, indemnification, and limitation of liability shall survive.</p>
+
+        <h3>12. GOVERNING LAW & DISPUTE RESOLUTION</h3>
+        <p>These Terms shall be governed by and construed in accordance with the laws of England and Wales, without regard to conflict of law principles. Any dispute arising from or relating to these Terms or your use of the Site shall be submitted to confidential arbitration in London, UK, unless the claim qualifies for small claims court. Both parties agree to waive any right to a jury trial or class action.</p>
+
+        <div class="signature-block">
+            <p>“By walking through the obsidian door, you honor the balance between spice and shadow. These covenants protect the sanctity of our shared table.”</p>
+            <p style="margin-top: 12px;">— The Keeper of the Crimson Codex, Velvet Aroma Pattern Atelier</p>
+        </div>
+
+        <div class="update-stamp">
+            📅 Last updated: 14th April 2026 — Version 2.1 (Crimson Covenant Edition)
+        </div>
+    </div>
+
+    <!-- cross-linking to other legal documents for completeness -->
+    <div class="policy-links">
+        <a href="privacy.html">🔒 Privacy Policy</a>
+        <a href="cookies.html">🍪 Cookies Policy</a>
+        <a href="contact.html">✉️ Contact Data Officer</a>
+        <a href="index.html">🏠 Return to Homepage</a>
+    </div>
+
+    <div style="background: #140707; border-radius: 32px; padding: 1.4rem; margin: 1.5rem 0; text-align: center; border-left: 4px solid #b54a4a;">
+        <p style="font-size: 0.95rem;">⚠️ The Velvet Aroma Pattern is a creative culinary platform. These Terms are legally binding — by continuing to browse, you acknowledge that you have read and accepted the complete Covenants above. For any disputes or clarifications, please contact our legal kitchen at <a href="mailto:legal@velvetaromapattern.com">legal@velvetaromapattern.com</a>.</p>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-contact">
+            <p>📍 <strong>Velvet Aroma Pattern Atelier</strong></p>
+            <p>42 Crimson Lane, Blackstone Quarter,<br>London, UK — EC1V 8AB</p>
+            <p>📞 +44 (0) 20 7946 0138</p>
+            <p>📧 hello@velvetaromapattern.com</p>
+        </div>
+        <div>
+            <p><strong>Legal Hub</strong><br><a href="terms.html">Terms of Service</a><br><a href="privacy.html">Privacy Policy</a><br><a href="cookies.html">Cookie Declaration</a></p>
+        </div>
+        <div>
+            <p><strong>Kitchen Hours</strong><br>Mon-Fri: 9am–6pm GMT<br>Weekend: Private events</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 Velvet Aroma Pattern — All rights reserved. The crimson & black lexicon is protected. Respect the pattern.
+    </div>
+</footer>
+
+<script>
+    (function() {
+        // Optional: add smooth scroll for any anchor links within terms
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if(targetId === "#" || targetId === "") return;
+                const targetElem = document.querySelector(targetId);
+                if(targetElem) {
+                    e.preventDefault();
+                    targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // small dynamic year for footer in case any copyright line needs consistency
+        const yearSpan = document.querySelector('.copyright');
+        if(yearSpan) {
+            const currentYear = new Date().getFullYear();
+            if(yearSpan.innerHTML.includes('2026')) {
+                // keep original but ensure it's dynamic? optional but fine
+            }
+        }
+        // console message for legal integrity
+        console.log("Velvet Aroma Pattern | Terms & Covenants loaded — respect the red-black code.");
+    })();
+</script>
+</body>
+</html>
